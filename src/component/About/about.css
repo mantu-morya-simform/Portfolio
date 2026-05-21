@@ -1,0 +1,99 @@
+.about__main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: calc(100vh - 61px);
+  gap: 100px;
+}
+
+.user__img {
+  max-height: 500px;
+  max-width: 500px;
+  border-radius: 8px;
+  box-shadow:
+    0 0 15px rgba(255, 140, 0, 0.35),
+    0 0 35px rgba(255, 140, 0, 0.2);
+}
+
+.about__left {
+  display: flex;
+  flex: 37;
+  justify-content: end;
+  align-items: center;
+}
+
+.about__right {
+  display: flex;
+  flex-direction: column;
+  flex: 63;
+  justify-content: space-between;
+  align-items: start;
+  min-height: 500px;
+}
+
+.about__head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+.about__head__white,
+.about__head__gray {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.about__work {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.about__work__one,
+.about__work__two,
+.about__work__three {
+  max-width: 900px;
+  font-size: 17px;
+  color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+}
+
+.about__exp {
+  width: 900px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.about__projects__built,
+.about__year__exp,
+.about__tech {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about__num {
+  font-size: 40px;
+  font-weight: 600;
+  color: rgb(249 115 22 / var(--tw-text-opacity, 1));
+}
+
+.about__data {
+  color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+}
+
+.about__download__resume button {
+  color: white;
+  padding: 10px 25px;
+  background: #f97316;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.about__download__resume button:hover {
+  background: #bb5105;
+}

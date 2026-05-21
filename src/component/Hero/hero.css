@@ -1,0 +1,123 @@
+.hero__main {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: calc(100vh - 61px);
+}
+
+.hero__available {
+  max-width: 300px;
+  padding: 5px;
+  display: flex;
+  gap: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding-left: 15px;
+}
+
+.available__sign {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: rgb(34 197 94 / var(--tw-bg-opacity, 1));
+}
+
+.hero__name {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 5px;
+}
+
+.hero__name__great,
+.hero__name__actual,
+.hero__surname {
+  font-size: 70px;
+  font-weight: 600;
+}
+
+.hero__name__actual {
+  color: rgb(249 115 22 / var(--tw-text-opacity, 1));
+}
+
+.hero__para {
+  max-width: 570px;
+}
+
+.hero__para__cont {
+  font-size: 18px;
+  color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+}
+
+.para__profile {
+  color: white;
+  font-weight: 600;
+}
+
+.hero__img {
+  max-height: 550px;
+  max-width: 500px;
+  border-radius: 8px;
+  box-shadow:
+    0 0 15px rgba(255, 140, 0, 0.35),
+    0 0 35px rgba(255, 140, 0, 0.2);
+}
+
+.hero__button {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0px;
+}
+
+.hero__view__btn,
+.hero__touch__btn {
+  color: white;
+  padding: 10px 25px;
+  background: #f97316;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.hero__touch__btn {
+  background: #ec0537;
+}
+
+.hero__view__btn:hover {
+  background: #bb5105;
+}
+
+.hero__touch__btn:hover {
+  background: #a30427;
+}
+
+.contact__icon__main {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact__icon__main button {
+  background: #131313;
+  border: none;
+  outline: none;
+  border-radius: 50%;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact__icon__main button:hover {
+  cursor: pointer;
+  background: #6b6666;
+}
