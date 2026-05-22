@@ -4,6 +4,9 @@
   align-items: center;
   height: calc(100vh - 61px);
   gap: 100px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .user__img {
@@ -17,7 +20,6 @@
 
 .about__left {
   display: flex;
-  flex: 37;
   justify-content: end;
   align-items: center;
 }
@@ -25,7 +27,7 @@
 .about__right {
   display: flex;
   flex-direction: column;
-  flex: 63;
+  gap: 5px;
   justify-content: space-between;
   align-items: start;
   min-height: 500px;
@@ -53,13 +55,12 @@
 .about__work__one,
 .about__work__two,
 .about__work__three {
-  max-width: 900px;
   font-size: 17px;
   color: rgb(163 163 163 / var(--tw-text-opacity, 1));
 }
 
 .about__exp {
-  width: 900px;
+  width: 100%;
   display: flex;
   justify-content: space-between;
 }
