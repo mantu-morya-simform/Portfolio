@@ -1,0 +1,171 @@
+.contact__main {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact__head {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.contact__head__white {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0;
+}
+
+.contact__head__gray {
+  font-size: 14px;
+  color: #999;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.contact__content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact__content__left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 55%;
+}
+
+.contact__content__left__head {
+  line-height: 1;
+}
+
+.left__head__first,
+.left__head__last {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.left__head__first {
+  color: #f97316;
+}
+
+.contact__content__left__message {
+  width: 80%;
+  font-size: 14px;
+}
+
+.contact__content__left__message p {
+  color: #999;
+  width: 100%;
+}
+
+.contact__content__left__detail {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.email,
+.phone,
+.location {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 50px;
+}
+
+.contact__icon {
+  height: 40px;
+  width: 40px;
+  border: 1px solid #999;
+  padding: 10px;
+  border-radius: 8px;
+  background: #000;
+}
+
+.contact__icon:hover {
+  color: #f97316;
+  cursor: pointer;
+  border: 1px solid #f97316;
+}
+
+.contact__content__right {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact__right__name__email {
+  display: flex;
+  gap: 10px;
+}
+
+.contact__right__name__cont input,
+.contact__right__email__cont input {
+  width: 100%;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  padding: 8px 10px;
+}
+
+.contact__right__subject {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__right__message {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__right__subject input {
+  width: 100%;
+  height: 50px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  padding: 8px 10px;
+}
+
+.contact__right__message textarea {
+  width: 100%;
+  height: 100px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  padding: 10px;
+  resize: none;
+}
+
+.contact__right__message textarea::placeholder {
+  text-align: left;
+}
+
+.send__message__btn {
+  color: white;
+  padding: 10px 25px;
+  background: #f97316;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.send__message__btn:hover {
+  background: #bb5105;
+}
