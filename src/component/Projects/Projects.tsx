@@ -2,8 +2,6 @@ import "./projects.css";
 import projectsData from "../Data/projectsData.ts";
 
 const Projects = () => {
-  const featuredProjects = projectsData.filter((p) => p.featured);
-
   return (
     <div id="projects" className="projects__main">
       <div className="projects__head">
@@ -14,7 +12,7 @@ const Projects = () => {
         <div className="projects__featured">
           <h3 className="projects__subtitle">Featured Projects</h3>
           <div className="projects__grid">
-            {featuredProjects.map((project) => (
+            {projectsData.map((project) => (
               <div key={project.id} className="project__card featured">
                 <div className="project__image">
                   <img src={project.image} alt={project.title} />

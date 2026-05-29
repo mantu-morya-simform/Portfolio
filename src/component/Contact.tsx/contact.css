@@ -26,10 +26,11 @@
 }
 
 .contact__content {
-  width: 100%;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
 }
 
 .contact__content__left {
@@ -40,7 +41,7 @@
 }
 
 .contact__content__left__head {
-  line-height: 1;
+  line-height: 1.2;
 }
 
 .left__head__first,
@@ -55,12 +56,12 @@
 
 .contact__content__left__message {
   width: 80%;
-  font-size: 14px;
 }
 
 .contact__content__left__message p {
   color: #999;
-  width: 100%;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .contact__content__left__detail {
@@ -73,24 +74,24 @@
 .phone,
 .location {
   display: flex;
-  justify-content: start;
   align-items: center;
-  gap: 50px;
+  gap: 25px;
 }
 
 .contact__icon {
-  height: 40px;
   width: 40px;
+  height: 40px;
   border: 1px solid #999;
   padding: 10px;
   border-radius: 8px;
   background: #000;
+  flex-shrink: 0;
 }
 
 .contact__icon:hover {
   color: #f97316;
   cursor: pointer;
-  border: 1px solid #f97316;
+  border-color: #f97316;
 }
 
 .contact__content__right {
@@ -98,8 +99,6 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  justify-content: flex-start;
-  align-items: flex-start;
   background: #1b1b1b;
   padding: 20px;
   border-radius: 10px;
@@ -110,21 +109,23 @@
   gap: 10px;
 }
 
+.contact__right__name__cont,
+.contact__right__email__cont {
+  width: 100%;
+}
+
 .contact__right__name__cont input,
-.contact__right__email__cont input {
+.contact__right__email__cont input,
+.contact__right__subject input,
+.contact__right__message textarea {
   width: 100%;
   border-radius: 4px;
-  outline: none;
   border: none;
-  padding: 8px 10px;
+  outline: none;
+  padding: 10px;
 }
 
-.contact__right__subject {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-}
-
+.contact__right__subject,
 .contact__right__message {
   width: 100%;
   display: flex;
@@ -132,26 +133,12 @@
 }
 
 .contact__right__subject input {
-  width: 100%;
   height: 50px;
-  border-radius: 4px;
-  outline: none;
-  border: none;
-  padding: 8px 10px;
 }
 
 .contact__right__message textarea {
-  width: 100%;
   height: 100px;
-  border-radius: 4px;
-  outline: none;
-  border: none;
-  padding: 10px;
   resize: none;
-}
-
-.contact__right__message textarea::placeholder {
-  text-align: left;
 }
 
 .send__message__btn {
@@ -159,7 +146,6 @@
   padding: 10px 25px;
   background: #f97316;
   border: none;
-  outline: none;
   cursor: pointer;
   border-radius: 4px;
   font-weight: bold;
@@ -168,4 +154,67 @@
 
 .send__message__btn:hover {
   background: #bb5105;
+}
+
+/* tablet */
+
+@media (max-width: 768px) {
+  .contact__content {
+    flex-direction: column;
+  }
+
+  .contact__content__left,
+  .contact__content__right {
+    width: 100%;
+  }
+
+  .contact__content__left__message {
+    width: 100%;
+  }
+
+  .left__head__first,
+  .left__head__last {
+    font-size: 32px;
+  }
+}
+
+/* mobile */
+
+@media (max-width: 480px) {
+  .contact__main {
+    padding: 30px 15px;
+  }
+
+  .contact__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .contact__head__white {
+    font-size: 18px;
+  }
+
+  .contact__head__gray {
+    font-size: 12px;
+  }
+
+  .left__head__first,
+  .left__head__last {
+    font-size: 26px;
+  }
+
+  .contact__right__name__email {
+    flex-direction: column;
+  }
+
+  .email,
+  .phone,
+  .location {
+    gap: 15px;
+  }
+
+  .send__message__btn {
+    width: 100%;
+  }
 }

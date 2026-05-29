@@ -1,3 +1,4 @@
+import userDetails from "../Data/userData";
 import "./about.css";
 
 const About = () => {
@@ -17,9 +18,9 @@ const About = () => {
         </div>
         <div className="about__work">
           <p className="about__work__one">
-            I'm Mantu Kumar Morya, a developer based in India with a strong
-            foundation in full-stack web development. I love creating intuitive
-            and performant applications that solve real-world problems.
+            I'm {userDetails.name}, a developer based in India with a strong
+            foundation in {userDetails.role}. I love creating intuitive and
+            performant applications that solve real-world problems.
           </p>
           <p className="about__work__two">
             With experience in modern JavaScript frameworks, backend
@@ -35,20 +36,22 @@ const About = () => {
         </div>
         <div className="about__exp">
           <div className="about__projects__built">
-            <p className="about__num">10+</p>
+            <p className="about__num">{userDetails.stats.projectsBuilt}+</p>
             <p className="about__data">Projects Built</p>
           </div>
           <div className="about__year__exp">
-            <p className="about__num">2+</p>
+            <p className="about__num">{userDetails.stats.yearsExperience}+</p>
             <p className="about__data">Years Experience</p>
           </div>
           <div className="about__tech">
-            <p className="about__num">5+</p>
+            <p className="about__num">{userDetails.stats.projectsBuilt}+</p>
             <p className="about__data">Technologies</p>
           </div>
         </div>
         <div className="about__download__resume">
-          <button>Download Resume </button>
+          <a href={userDetails.resume} download>
+            <button>Download Resume</button>
+          </a>
         </div>
       </div>
     </div>

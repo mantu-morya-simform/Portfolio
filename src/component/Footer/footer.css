@@ -31,7 +31,7 @@
   gap: 30px;
 }
 
-.footer__navbar button {
+.footer__navbar a {
   background: #131313;
   border: none;
   outline: none;
@@ -43,7 +43,7 @@
   align-items: center;
 }
 
-.footer__navbar button:hover {
+.footer__navbar a:hover {
   cursor: pointer;
   background: #6b6666;
 }
@@ -51,4 +51,19 @@
 .footer__copyright__para {
   color: #999;
   font-size: 14px;
+}
+
+
+/* mobile */
+
+@media (max-width: 480px) {
+
+
+  .footer__name {
+    display: none;
+  }
+
+  .footer__navbar {
+    display: none;
+  }
 }
