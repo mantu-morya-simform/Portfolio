@@ -1,38 +1,34 @@
 .hero__main {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-between;
   align-items: center;
-  height: calc(100vh - 61px);
+  min-height: calc(100vh - 61px);
   padding: 40px 20px;
   max-width: 1200px;
   margin: 0 auto;
+  gap: 40px;
 }
 
 .hero__available {
   max-width: 300px;
-  padding: 5px;
   display: flex;
+  align-items: center;
   gap: 15px;
+  padding: 8px 15px;
   border: 1px solid rgba(255, 255, 255, 0.05);
   border-radius: 20px;
-  display: flex;
-  justify-content: start;
-  align-items: center;
-  padding-left: 15px;
 }
 
 .available__sign {
-  height: 12px;
   width: 12px;
+  height: 12px;
   border-radius: 50%;
-  background: rgb(34 197 94 / var(--tw-bg-opacity, 1));
+  background: rgb(34 197 94);
 }
 
 .hero__name {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: start;
   gap: 5px;
 }
 
@@ -44,7 +40,7 @@
 }
 
 .hero__name__actual {
-  color: rgb(249 115 22 / var(--tw-text-opacity, 1));
+  color: rgb(249 115 22);
 }
 
 .hero__para {
@@ -53,7 +49,8 @@
 
 .hero__para__cont {
   font-size: 18px;
-  color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+  color: rgb(163 163 163);
+  line-height: 1.7;
 }
 
 .para__profile {
@@ -62,7 +59,7 @@
 }
 
 .hero__img {
-  max-height: 550px;
+  width: 100%;
   max-width: 500px;
   border-radius: 8px;
   box-shadow:
@@ -73,20 +70,27 @@
 .hero__button {
   display: flex;
   gap: 20px;
-  padding: 20px 0px;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+
+.hero__button a {
+  text-decoration: none;
 }
 
 .hero__view__btn,
 .hero__touch__btn {
   color: white;
   padding: 10px 25px;
-  background: #f97316;
   border: none;
-  outline: none;
   cursor: pointer;
   border-radius: 4px;
   font-weight: bold;
   font-size: 15px;
+}
+
+.hero__view__btn {
+  background: #f97316;
 }
 
 .hero__touch__btn {
@@ -103,24 +107,96 @@
 
 .contact__icon__main {
   display: flex;
-  justify-content: start;
   align-items: center;
   gap: 20px;
 }
 
-.contact__icon__main button {
+.contact__icon__main a {
   background: #131313;
-  border: none;
-  outline: none;
   border-radius: 50%;
-  height: 50px;
   width: 50px;
+  height: 50px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.contact__icon__main button:hover {
-  cursor: pointer;
+.contact__icon__main a:hover {
   background: #6b6666;
+}
+
+/* tablet */
+
+@media (max-width: 768px) {
+  .hero__main {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 100px;
+    gap: 30px;
+  }
+
+  .hero__name {
+    align-items: center;
+  }
+
+  .hero__name__great,
+  .hero__name__actual,
+  .hero__surname {
+    font-size: 50px;
+  }
+
+  .hero__para {
+    max-width: 100%;
+  }
+
+  .hero__button {
+    justify-content: center;
+  }
+
+  .contact__icon__main {
+    justify-content: center;
+  }
+
+  .hero__available {
+    margin: 0 auto;
+  }
+
+  .hero__img {
+    max-width: 350px;
+  }
+}
+
+/* mobile */
+
+@media (max-width: 480px) {
+
+  .hero__name__great,
+  .hero__name__actual,
+  .hero__surname {
+    font-size: 36px;
+  }
+
+  .hero__para__cont {
+    font-size: 15px;
+  }
+
+  .hero__button {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__view__btn,
+  .hero__touch__btn {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .hero__img {
+    max-width: 280px;
+  }
+
+  .contact__icon__main a {
+    width: 45px;
+    height: 45px;
+  }
 }

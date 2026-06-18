@@ -2,6 +2,7 @@ import { FaPhone } from "react-icons/fa";
 import "./contact.css";
 import { MdOutlineMail } from "react-icons/md";
 import { IoLocation } from "react-icons/io5";
+import userDetails from "../Data/userData";
 function Contact() {
   return (
     <div className="contact__main" id="contact">
@@ -26,21 +27,21 @@ function Contact() {
               <MdOutlineMail className="contact__icon" />
               <div>
                 <label>Email</label>
-                <p>mantukumar@example.com</p>
+                <p>{userDetails.email}</p>
               </div>
             </div>
             <div className="phone">
               <FaPhone className="contact__icon" />
               <div>
                 <label>Phone</label>
-                <p>9649486218</p>
+                <p>{userDetails.phone}</p>
               </div>
             </div>
             <div className="location">
               <IoLocation className="contact__icon" />
               <div>
                 <label>Location</label>
-                <p>India</p>
+                <p>{userDetails.location}</p>
               </div>
             </div>
           </div>

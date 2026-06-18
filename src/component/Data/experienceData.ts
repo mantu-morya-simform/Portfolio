@@ -1,48 +1,67 @@
 const experienceData = [
   {
     id: 1,
-    title: "Senior Frontend Developer",
-    company: "Tech Company ABC",
-    duration: "Jan 2023 - Present",
-    location: "Remote",
+    title: "Trainee Engineer",
+    company: "Simform Software LLP",
+    duration: "Jan 2026 - Present",
+    location: "Ahmedabad, Gujarat, India",
     description:
-      "Leading frontend development initiatives and mentoring junior developers. Building scalable React applications with TypeScript.",
+      "Working as a Trainee Engineer, contributing to modern web application development using frontend and backend technologies. Gaining hands-on experience in scalable architecture, testing, and clean code practices.",
+
     highlights: [
-      "Developed and maintained 5+ React/Next.js applications",
-      "Improved application performance by 40% through optimization",
-      "Led team of 3 junior developers",
-      "Implemented CI/CD pipelines using GitHub Actions",
+      "Built responsive user interfaces using React.js",
+      "Developed reusable frontend components with clean architecture",
+      "Worked with HTML, CSS, JavaScript, and modern React patterns",
+      "Implemented responsive layouts using Tailwind CSS and utility-first styling",
+      "Worked with CSS tokens and reusable design systems",
+      "Used Git and GitHub for version control and collaboration",
+      "Worked in Linux-based development environments",
+      "Integrated REST APIs and managed frontend data flow",
+      "Applied frontend debugging and basic web security practices",
     ],
+
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "SQL",
+      "Jest",
+      "Tailwind CSS",
+    ],
+
+    thumbnail: "/exp2.svg",
   },
+
   {
     id: 2,
-    title: "Full Stack Developer",
-    company: "StartUp XYZ",
-    duration: "Jun 2021 - Dec 2022",
-    location: "Bangalore, India",
+    title: "Software Development Engineer Intern",
+    company: "Bonrix Software Systems",
+    duration: "Jan 2025 - Mar 2025",
+    location: "Ahmedabad, Gujarat, India",
+
     description:
-      "Built full-stack web applications using MERN stack. Worked on backend APIs and database design.",
+      "Worked on a Quotation and Proforma Invoice Management System with automated PDF generation, role-based access control (RBAC), and management of products, customers, and payment workflows.",
+
     highlights: [
-      "Created 8+ REST APIs using Node.js/Express",
-      "Designed MongoDB schemas for complex data models",
-      "Implemented user authentication and authorization",
-      "Deployed applications on AWS and Vercel",
+      "Developed quotation and proforma invoice modules",
+      "Implemented Role-Based Access Control (RBAC)",
+      "Integrated automated PDF generation functionality",
+      "Managed products, customers, and payment methods",
+      "Built responsive UI using React.js and Tailwind CSS",
     ],
-  },
-  {
-    id: 3,
-    title: "Junior Web Developer",
-    company: "Web Solutions Pvt Ltd",
-    duration: "Jan 2020 - May 2021",
-    location: "New Delhi, India",
-    description:
-      "Started career building responsive websites and learning web development fundamentals.",
-    highlights: [
-      "Built 20+ responsive websites using HTML/CSS/JavaScript",
-      "Collaborated with designers on UI/UX implementation",
-      "Fixed bugs and optimized existing codebase",
-      "Learned modern JavaScript frameworks and best practices",
+
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Hono",
+      "SQL",
+      "Jest",
+      "Tailwind CSS",
+      "React Router",
+      "React Icons",
     ],
+
+    thumbnail: "/exp1.svg",
   },
 ];
 
