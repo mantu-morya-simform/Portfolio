@@ -1,6 +1,8 @@
 import "./App.css";
 import About from "./component/About/About";
+import Contact from "./component/Contact.tsx/Contact";
 import Experience from "./component/Experience/Experience";
+import Footer from "./component/Footer/Footer";
 import Header from "./component/Header/Header";
 import Hero from "./component/Hero/Hero";
 import Projects from "./component/Projects/Projects";
@@ -16,6 +18,8 @@ function App() {
       <SkillsList />
       <Experience />
       <Projects />
+      <Contact />
+      <Footer />
     </div>
   );
 }
